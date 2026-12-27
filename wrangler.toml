@@ -8,6 +8,6 @@ GITHUB_CLIENT_ID = "Ov23liQIZGIGExqmcAP6"
 GITHUB_OWNER = "myh1990"
 GITHUB_REPO = "NavSphere"
 GITHUB_BRANCH = "main"
-NEXTAUTH_URL = "https://navsphere-5gf.pages.dev/api/auth/callback/github"
+NEXTAUTH_URL = "https://navsphere-5gf.pages.dev/api/auth/"
 NEXT_PUBLIC_API_URL="https://navsphere-5gf.pages.dev/"
 
